@@ -1,0 +1,19 @@
+name: garden
+scene_dir: data/background/garden
+gaussian_output: outputs/background/garden_3dgs
+final_ply: outputs/background/garden_3dgs.ply
+
+dataset:
+  source: mipnerf360
+  scene: garden
+  # Selected background scene for HW3 Task 1.
+  expected_images_dir: images
+  images: 185
+  has_colmap_sparse: true
+
+train:
+  iterations: 30000
+  resolution: -1
+  sh_degree: 3
+  eval: true
+  white_background: false

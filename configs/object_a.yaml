@@ -1,0 +1,23 @@
+name: object_a
+input_images: data/object_a/images
+colmap_workspace: data/object_a/colmap
+gaussian_output: outputs/object_a/gaussian_model
+final_ply: outputs/object_a/object_a_3dgs.ply
+
+colmap:
+  camera_model: OPENCV
+  matcher: exhaustive
+  image_max_size: 1600
+
+train:
+  iterations: 30000
+  resolution: -1
+  sh_degree: 3
+  eval: true
+  white_background: false
+
+crop:
+  enabled: true
+  bbox_min: [-4.0, -2.0, 2.0]
+  bbox_max: [10.0, 6.0, 12.0]
+  min_opacity: 0.02

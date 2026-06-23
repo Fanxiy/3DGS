@@ -1,0 +1,49 @@
+inputs:
+  background: outputs/background/garden_3dgs.ply
+  object_a: outputs/object_a/object_a_3dgs.ply
+  object_b: outputs/object_b/object_b_3dgs.ply
+  object_c: outputs/object_c/object_c_3dgs.ply
+
+output:
+  merged_ply: outputs/fusion/merged_scene_3dgs.ply
+  video: outputs/videos/roaming_3dgs.mp4
+  metrics: outputs/metrics/fusion_summary.json
+
+filter:
+  min_opacity: 0.01
+  max_scale: 2.0
+
+objects:
+  object_a:
+    translation: [-0.0053, 1.6598, 0.7815]
+    rotation_deg: [0.0, 15.0, 0.0]
+    scale: 0.16
+    anchor: bottom_center
+  object_b:
+    translation: [0.9753, 1.5227, 1.0186]
+    rotation_deg: [0.0, -20.0, 0.0]
+    scale: 0.24
+    anchor: bottom_center
+  object_c:
+    translation: [1.8333, 1.3997, 1.2317]
+    rotation_deg: [0.0, 20.0, 0.0]
+    scale: 0.22
+    anchor: bottom_center
+
+background_cutouts:
+  enabled: false
+  radius: 0.25
+  height: 0.8
+
+camera_path:
+  source_cameras_json: outputs/background/garden_3dgs/cameras.json
+  num_frames: 300
+  fps: 30
+  width: 1920
+  height: 1080
+  type: circle
+  radius: 2.25
+  height: -1.00
+  angle_offset_deg: 170
+  sweep_deg: 100
+  look_at: [0.76, 0.99, 1.66]

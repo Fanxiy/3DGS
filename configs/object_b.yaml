@@ -1,0 +1,18 @@
+name: object_b
+method: threestudio_sds
+prompt: "a photorealistic wooden treasure chest with gold trim, high detail, 360 degree view"
+negative_prompt: "low quality, blurry, distorted, extra limbs, text, watermark"
+
+threestudio:
+  config: configs/dreamfusion-if.yaml
+  max_steps: 10000
+  gpu: 0
+  output_dir: outputs/object_b/threestudio
+
+export:
+  mesh_path: outputs/object_b/object_b.obj
+  texture_path: outputs/object_b/object_b_texture.png
+  gaussian_ply: outputs/object_b/object_b_3dgs.ply
+  num_gaussians: 100000
+  opacity: 0.85
+  scale_multiplier: 1.0

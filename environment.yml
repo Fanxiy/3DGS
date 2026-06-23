@@ -1,0 +1,41 @@
+name: hw3_task1_3dgs
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.4
+  - numpy
+  - scipy
+  - matplotlib
+  - pillow
+  - pyyaml
+  - tqdm
+  - ffmpeg
+  - cmake
+  - ninja
+  - pip:
+      - opencv-python
+      - imageio
+      - imageio-ffmpeg
+      - plyfile
+      - trimesh
+      - open3d
+      - rembg
+      - tensorboard
+      - wandb
+      - lpips
+      - scikit-image
+      - rich
+      - tyro
+      - einops
+      - omegaconf
+      - diffusers
+      - transformers
+      - accelerate
+      - xatlas

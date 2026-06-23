@@ -1,0 +1,26 @@
+name: object_c
+method: zero123_single_image_to_3d
+input_image: data/object_c/raw/input.jpg
+rgba_image: data/object_c/processed/input_rgba.png
+
+preprocess:
+  remove_background: true
+  recenter: true
+  size: 256
+
+zero123:
+  # This project intentionally keeps Zero123 as the required route.
+  # Configure after installing the chosen Zero123 implementation.
+  repo_dir: external/zero123
+  output_dir: outputs/object_c/zero123
+  config: configs/zero123.yaml
+  steps: 10000
+  gpu: 0
+
+export:
+  mesh_path: outputs/object_c/object_c.obj
+  texture_path: outputs/object_c/object_c_texture.png
+  gaussian_ply: outputs/object_c/object_c_3dgs.ply
+  num_gaussians: 100000
+  opacity: 0.85
+  scale_multiplier: 1.0

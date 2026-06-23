@@ -1,0 +1,26 @@
+project_root: /home/gmemory/HW3_Task1_3DGS_AIGC
+
+external:
+  gaussian_splatting: external/gaussian-splatting
+  threestudio: external/threestudio
+  zero123: external/zero123
+
+data:
+  object_a_images: data/object_a/images
+  object_c_raw_image: data/object_c/raw/input.jpg
+  object_c_rgba: data/object_c/processed/input_rgba.png
+  background_scene: data/background/garden
+
+outputs:
+  object_a_model: outputs/object_a/gaussian_model
+  object_a_ply: outputs/object_a/object_a_3dgs.ply
+  object_b_mesh: outputs/object_b/object_b.obj
+  object_b_texture: outputs/object_b/object_b_texture.png
+  object_b_ply: outputs/object_b/object_b_3dgs.ply
+  object_c_mesh: outputs/object_c/object_c.obj
+  object_c_texture: outputs/object_c/object_c_texture.png
+  object_c_ply: outputs/object_c/object_c_3dgs.ply
+  background_model: outputs/background/garden_3dgs
+  background_ply: outputs/background/garden_3dgs.ply
+  merged_ply: outputs/fusion/merged_scene_3dgs.ply
+  roaming_video: outputs/videos/roaming_3dgs.mp4
